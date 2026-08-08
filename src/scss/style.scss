@@ -1,0 +1,11 @@
+// ===== Настройки =====
+@import "base/variables";
+@import "base/mixins";
+@import "base/fonts";
+@import "base/reset";
+
+// ===== Общие блоки =====
+@import "components/header";
+
+// ===== Утилиты =====
+@import "base/utils";
