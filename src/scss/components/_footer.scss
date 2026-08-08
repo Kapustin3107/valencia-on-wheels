@@ -1,0 +1,99 @@
+.footer {
+  background: $color-bg-footer;
+  padding: 64px 0 32px;
+  margin-top: 40px;
+
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba($color-border-light, 0.1);
+
+    @include respond(desktop) {
+      flex-direction: column;
+      gap: 32px;
+    }
+  }
+
+  &--footer {
+    flex-shrink: 0;
+  }
+
+  &__nav {
+    display: flex;
+    gap: 48px;
+    flex-wrap: wrap;
+
+    @include respond(tablet) {
+      gap: 24px;
+    }
+  }
+
+  &__col {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__col-title {
+    color: $color-text-footer;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  &__link {
+    color: rgba($color-text-footer, 0.43);
+    font-size: 16px;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: $color-text-footer;
+    }
+  }
+
+  &__instagram {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 1px solid rgba($color-border-light, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: border-color 0.2s ease;
+
+    &:hover {
+      border-color: $color-accent-end;
+    }
+  }
+
+  &__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding-top: 32px;
+
+    @include respond(tablet) {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+
+  &__phone {
+    font-size: 20px;
+    font-weight: 600;
+    background: $gradient-accent;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+
+  &__copy {
+    font-size: 14px;
+    color: rgba($color-text-footer, 0.5);
+  }
+}

@@ -1,13 +1,44 @@
 .header {
-  padding: 20px 0;
-  border-bottom: 1px solid #eee;
+  padding: 24px 0;
 
-  .logo {
-    @include flex-center;
-    gap: 8px;
-    font-weight: 600;
-    font-size: 20px;
-    color: $color-primary;
-    width: fit-content;
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 24px;
+  letter-spacing: -0.03em;
+  background: $gradient-accent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+
+  @include respond(tablet) {
+    display: none;
+  }
+
+  &__link {
+    font-size: 16px;
+    color: $color-text-muted;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: $color-white;
+    }
+
+    &--active {
+      color: $color-white;
+      font-weight: 600;
+    }
   }
 }

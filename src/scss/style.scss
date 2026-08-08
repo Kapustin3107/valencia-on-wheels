@@ -3,9 +3,14 @@
 @import "base/mixins";
 @import "base/fonts";
 @import "base/reset";
-
-// ===== Общие блоки =====
-@import "components/header";
-
-// ===== Утилиты =====
 @import "base/utils";
+
+// ===== Блоки страницы =====
+@import "components/header";
+@import "components/hero";
+@import "components/features";
+@import "components/make";
+@import "components/products";
+@import "components/events";
+@import "components/contacts";
+@import "components/footer";

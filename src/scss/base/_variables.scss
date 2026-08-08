@@ -1,8 +1,31 @@
-// Цвета
-$color-primary: #2b6cff;
-$color-text: #1a1a1a;
-$color-bg: #ffffff;
-$color-muted: #6b7280;
+// Цвета — извлечены из Figma-макета "StarBucks"
+
+// Фон
+$color-bg: #121517;           // основной тёмный фон страниц
+$color-bg-footer: #0b0c0d;    // фон подвала (чуть темнее основного)
+$color-white: #ffffff;
+
+// Акцент (фирменный зелёный градиент Starbucks)
+$color-accent-start: #237249; // тёмно-зелёный (начало градиента)
+$color-accent-end: #35c66b;   // светло-зелёный (конец градиента)
+$gradient-accent: linear-gradient(90deg, #{$color-accent-start} 0%, #{$color-accent-end} 100%);
+
+// Текст
+$color-text: #ffffff;               // основной текст на тёмном фоне
+$color-text-muted: #d9d9d9;         // приглушённый текст на тёмном фоне
+$color-text-footer: #bbb3b3;        // текст в подвале
+$color-text-footer-dim: rgba(187, 179, 179, 0.43); // второстепенные ссылки в подвале
+$color-text-on-light: rgba(18, 21, 23, 0.9);       // текст на светлых карточках
+$color-text-dark: #121517;          // тёмный текст (на светлых карточках)
+
+// Обводки
+$color-border-light: #dadada;   // светлая обводка (на тёмном фоне)
+$color-border-accent: #237249;  // акцентная зелёная обводка
+
+// Тени
+$shadow-soft: 0 25px 51px rgba(0, 0, 0, 0.19);
+$shadow-card: 0 4px 46px rgba(0, 0, 0, 0.48);
+$shadow-text: 0 4px 4px rgba(0, 0, 0, 0.25);
 
 // Шрифты
 $font-main: 'Montserrat', sans-serif;

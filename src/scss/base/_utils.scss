@@ -9,3 +9,54 @@
   fill: currentColor;
   vertical-align: middle;
 }
+
+.text-gradient {
+  background: $gradient-accent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+// Кнопки
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px 32px;
+  border-radius: 100px;
+  font-family: $font-main;
+  font-weight: 600;
+  font-size: 16px;
+  white-space: nowrap;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    opacity: 0.9;
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+.btn--accent {
+  background: $gradient-accent;
+  color: $color-white;
+  border: none;
+}
+
+.btn--outline {
+  background: transparent;
+  color: $color-text-muted;
+  border: 1px solid $color-border-light;
+}
+
+.btn--sm {
+  padding: 10px 20px;
+  font-size: 14px;
+}
+
+.btn--with-icon svg {
+  flex-shrink: 0;
+}

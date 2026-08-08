@@ -3,29 +3,385 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Верстка</title>
+  <title>StarBucks — New Cafe</title>
   <link rel="stylesheet" href="css/style.min.css">
 </head>
 <body>
 
+  <!-- ===== HEADER ===== -->
   <header class="header">
-    <div class="container">
-      <a href="#" class="logo">
-        <svg class="icon icon--logo" width="32" height="32">
-          <use xlink:href="img/sprite.svg#star"></use>
-        </svg>
-        Мой сайт
-      </a>
+    <div class="container header__inner">
+      <a href="#" class="logo">StarBucks</a>
+      <nav class="nav">
+        <a href="#" class="nav__link nav__link--active">Home</a>
+        <a href="#products" class="nav__link">Shop</a>
+        <a href="#" class="nav__link">Select</a>
+      </nav>
     </div>
   </header>
 
   <main>
-    <div class="container">
-      <h1>Привет, это заготовка вёрстки</h1>
-      <p>SCSS, SVG-спрайт и оптимизированные картинки уже подключены.</p>
-      <img src="img/example.jpg" alt="Пример" width="600" loading="lazy">
-    </div>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">New Cafe<br>by <span class="text-gradient">StarBucks</span></h1>
+          <p class="hero__text">
+            Have time to buy the most harmonious drinks in the new Starbucks
+            coffee and don't forget about the discount!
+          </p>
+          <div class="hero__actions">
+            <a href="#products" class="btn btn--accent">Select a coffee</a>
+            <a href="#" class="btn btn--outline">More</a>
+          </div>
+          <ul class="stats">
+            <li class="stats__item">
+              <span class="stats__value">9k+</span>
+              <span class="stats__label">Premium Users</span>
+            </li>
+            <li class="stats__item">
+              <span class="stats__value">2k+</span>
+              <span class="stats__label">Happy Customer</span>
+            </li>
+            <li class="stats__item">
+              <span class="stats__value">28+</span>
+              <span class="stats__label">Awards Winning</span>
+            </li>
+          </ul>
+        </div>
+        <div class="hero__media">
+          <img
+            class="hero__photo"
+            src="https://www.figma.com/api/mcp/asset/a905b693-77d3-42bf-8726-5d7aa7e485e4.png"
+            alt="Чашка кофе StarBucks"
+            width="468"
+            height="629"
+          >
+          <div class="hero__badge">
+            <span class="hero__badge-value">45%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section class="features">
+      <div class="container">
+        <div class="features__grid">
+
+          <article class="feature-card">
+            <div class="feature-card__icon-wrap feature-card__icon-wrap--badge">
+              <span class="feature-card__badge">we<br>have</span>
+            </div>
+            <h3 class="feature-card__title">Tasty</h3>
+            <p class="feature-card__text">We have the most delicious coffee</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon-wrap">
+              <img
+                src="https://www.figma.com/api/mcp/asset/2ff74215-d911-49d1-a388-2dae7d36714e.svg"
+                alt=""
+                width="80"
+                height="80"
+                class="feature-card__icon"
+              >
+            </div>
+            <h3 class="feature-card__title">Fast</h3>
+            <p class="feature-card__text">Our cafe will serve you quickly</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__icon-wrap">
+              <img
+                src="https://www.figma.com/api/mcp/asset/2ff74215-d911-49d1-a388-2dae7d36714e.svg"
+                alt=""
+                width="80"
+                height="80"
+                class="feature-card__icon"
+              >
+            </div>
+            <h3 class="feature-card__title">Available</h3>
+            <p class="feature-card__text">Cafe will serve at the most pleasant prices</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WE MAKE DELICIOUS ===== -->
+    <section class="make">
+      <div class="container make__inner">
+        <div class="make__media">
+          <img
+            class="make__photo make__photo--back"
+            src="https://www.figma.com/api/mcp/asset/e0c90221-5268-4c64-bf03-b0968942d71c.png"
+            alt="Приготовление кофе"
+            width="465"
+            height="684"
+          >
+          <img
+            class="make__photo make__photo--front"
+            src="https://www.figma.com/api/mcp/asset/e0c90221-5268-4c64-bf03-b0968942d71c.png"
+            alt="Бариста готовит напиток"
+            width="465"
+            height="684"
+          >
+          <div class="make__star">
+            <span>we have</span>
+          </div>
+        </div>
+        <div class="make__content">
+          <h2 class="make__title">We make <span class="text-gradient">delicious</span></h2>
+          <p class="make__text">
+            Only in 2021 we have made more than 100,000 orders for you, your loved
+            ones, all of you, and in 2022 we are ready to destroy the market
+          </p>
+          <a href="#" class="btn btn--accent btn--with-icon">
+            Cooking Process
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 2L12 8L4 14V2Z" fill="currentColor"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRODUCTS ===== -->
+    <section class="products" id="products">
+      <div class="container">
+        <div class="products__head">
+          <h2 class="products__title">New Our <span class="text-gradient">Products</span></h2>
+          <p class="products__text">
+            Have time to buy the most harmonious drinks in the new Starbucks coffee
+            and don't forget about the discount!
+          </p>
+        </div>
+
+        <div class="products__grid">
+
+          <article class="product-card">
+            <div class="product-card__photo-wrap">
+              <img
+                src="https://www.figma.com/api/mcp/asset/f04cd741-cf45-481f-a8f9-8ba468f7d825.png"
+                alt="Fast — кофе навынос"
+                width="180"
+                height="242"
+              >
+            </div>
+            <span class="product-card__badge">Fast</span>
+            <p class="product-card__text">Our cafe will serve you quickly</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <strong>7,45$</strong>
+                <span>330 ml</span>
+              </div>
+              <a href="#" class="btn btn--accent btn--sm">Buy Product</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__photo-wrap">
+              <img
+                src="https://www.figma.com/api/mcp/asset/91766e77-641c-4e56-82cb-d4ddec9513e9.png"
+                alt="Cappuccino"
+                width="180"
+                height="242"
+              >
+            </div>
+            <span class="product-card__badge">Cappuccino</span>
+            <p class="product-card__text">Our cafe will serve you quickly</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <strong>7,45$</strong>
+                <span>330 ml</span>
+              </div>
+              <a href="#" class="btn btn--accent btn--sm">Buy Product</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__photo-wrap">
+              <img
+                src="https://www.figma.com/api/mcp/asset/f04cd741-cf45-481f-a8f9-8ba468f7d825.png"
+                alt="Fast — кофе навынос"
+                width="180"
+                height="242"
+              >
+            </div>
+            <span class="product-card__badge">Fast</span>
+            <p class="product-card__text">Our cafe will serve you quickly</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <strong>7,45$</strong>
+                <span>330 ml</span>
+              </div>
+              <a href="#" class="btn btn--accent btn--sm">Buy Product</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__photo-wrap">
+              <img
+                src="https://www.figma.com/api/mcp/asset/a905b693-77d3-42bf-8726-5d7aa7e485e4.png"
+                alt="Available"
+                width="180"
+                height="242"
+              >
+            </div>
+            <span class="product-card__badge">Available</span>
+            <p class="product-card__text">Cafe will serve at the most pleasant prices</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <strong>7,45$</strong>
+                <span>330 ml</span>
+              </div>
+              <a href="#" class="btn btn--accent btn--sm">Buy Product</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EVENTS ===== -->
+    <section class="events">
+      <div class="container">
+        <div class="events__head">
+          <h2 class="events__title">Our New <span class="text-gradient">Events</span></h2>
+          <p class="events__text">
+            Only in 2021 we have made more than 100,000 orders for you, your loved
+            ones, all of you, and in 2022 we are ready to destroy the market
+          </p>
+        </div>
+
+        <div class="events__grid">
+          <article class="event-tile event-tile--large" style="background-image:url('https://www.figma.com/api/mcp/asset/c9920c33-6e58-49a4-8ba3-92a735a74dde.png')">
+            <h3 class="event-tile__title">Kitchen Tour</h3>
+            <a href="#" class="btn btn--accent btn--sm">More</a>
+          </article>
+          <article class="event-tile event-tile--large" style="background-image:url('https://www.figma.com/api/mcp/asset/de215f49-0176-4f63-8ff9-35fbaedb6b50.svg')">
+            <h3 class="event-tile__title">Two Coffee For 1 Price</h3>
+            <a href="#" class="btn btn--accent btn--sm">More</a>
+          </article>
+          <article class="event-tile" style="background-image:url('https://www.figma.com/api/mcp/asset/f3bfaade-2cb4-4759-b879-18021419925a.png')">
+            <h3 class="event-tile__title">Free Coffee<br>For 3 Coffee</h3>
+            <a href="#" class="btn btn--accent btn--sm">More</a>
+          </article>
+          <article class="event-tile" style="background-image:url('https://www.figma.com/api/mcp/asset/f2d95502-bdb6-4cb4-92da-2bd8bfa4d0ea.png')">
+            <h3 class="event-tile__title">Our Instagram</h3>
+            <a href="#" class="btn btn--accent btn--sm">More</a>
+          </article>
+          <article class="event-tile" style="background-image:url('https://www.figma.com/api/mcp/asset/7d5c5184-7f6e-491f-a685-4645f8a8bc6c.png')">
+            <h3 class="event-tile__title">Where Are You<br>Choose Us?</h3>
+            <a href="#" class="btn btn--accent btn--sm">More</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACTS ===== -->
+    <section class="contacts">
+      <div class="container contacts__inner">
+        <div class="contacts__media">
+          <img
+            src="https://www.figma.com/api/mcp/asset/17f1885f-65a4-4765-b631-8bbdac27a6c2.png"
+            alt="Кофейня StarBucks"
+            width="354"
+            height="521"
+          >
+          <div class="contacts__star"><span>we have</span></div>
+        </div>
+        <div class="contacts__content">
+          <h2 class="contacts__title">Our <span class="text-gradient">Contacts</span></h2>
+          <p class="contacts__text">
+            Have time to buy the most harmonious drinks in the new Starbucks coffee
+            and don't forget about the discount!
+          </p>
+
+          <ul class="contacts__list">
+            <li class="contacts__item">
+              <span class="contacts__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="2" y="2" width="20" height="20" rx="6" stroke="white" stroke-width="1.5"/>
+                  <circle cx="12" cy="12" r="4.5" stroke="white" stroke-width="1.5"/>
+                  <circle cx="17.5" cy="6.5" r="1" fill="white"/>
+                </svg>
+              </span>
+              @supercoffee
+            </li>
+            <li class="contacts__item">
+              <span class="contacts__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M4 4C4 13.9411 12.0589 22 22 22V18.5C22 17.9477 21.5523 17.5 21 17.5C19.5 17.5 18 17 17 16C16 15 15.5 13.5 15.5 12C15.5 11.4477 15.0523 11 14.5 11H11C10.4477 11 10 10.5523 10 10V6.5C10 5.94772 9.55228 5.5 9 5.5C7.5 5.5 6 5 5 4C4.7 3.7 4 3.7 4 4Z" stroke="white" stroke-width="1.5" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              +7-999-999-99-99
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
   </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+
+      <div class="footer__top">
+        <a href="#" class="logo logo--footer">StarBucks</a>
+
+        <nav class="footer__nav">
+          <div class="footer__col">
+            <span class="footer__col-title">Main</span>
+            <a href="#" class="footer__link">Buy</a>
+            <a href="#" class="footer__link">More</a>
+          </div>
+          <div class="footer__col">
+            <span class="footer__col-title">We make</span>
+            <a href="#" class="footer__link">Process</a>
+          </div>
+          <div class="footer__col">
+            <span class="footer__col-title">Products</span>
+            <a href="#" class="footer__link">Cappuccino</a>
+            <a href="#" class="footer__link">Fast</a>
+          </div>
+          <div class="footer__col">
+            <span class="footer__col-title">Events</span>
+            <a href="#" class="footer__link">Drinks</a>
+            <a href="#" class="footer__link">Eat</a>
+          </div>
+          <div class="footer__col">
+            <span class="footer__col-title">Contacts</span>
+            <a href="#" class="footer__link">Instagram</a>
+            <a href="#" class="footer__link">Number</a>
+          </div>
+        </nav>
+
+        <a href="#" class="footer__instagram" aria-label="Instagram StarBucks">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="20" height="20" rx="6" stroke="url(#footer-ig-gradient)" stroke-width="1.5"/>
+            <circle cx="12" cy="12" r="4.5" stroke="url(#footer-ig-gradient)" stroke-width="1.5"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="url(#footer-ig-gradient)"/>
+            <defs>
+              <linearGradient id="footer-ig-gradient" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#237249"/>
+                <stop offset="1" stop-color="#35C66B"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer__bottom">
+        <span class="footer__phone">+7-999-999-99-99</span>
+        <span class="footer__copy">© 2026 StarBucks. Все права защищены.</span>
+      </div>
+
+    </div>
+  </footer>
 
   <script src="js/main.min.js"></script>
 </body>

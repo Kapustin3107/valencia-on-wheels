@@ -1,0 +1,108 @@
+.products {
+  padding: 40px 0 100px;
+
+  &__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 40px;
+    margin-bottom: 56px;
+
+    @include respond(tablet) {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+
+  &__title {
+    font-size: 56px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    flex-shrink: 0;
+
+    @include respond(tablet) {
+      font-size: 36px;
+    }
+  }
+
+  &__text {
+    color: $color-text-muted;
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 420px;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+
+    @include respond(desktop) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include respond(mobile) {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+.product-card {
+  background: linear-gradient(255deg, #ffffff 5%, #e5e5e5 64%, #fbfbfb 88%);
+  border-radius: 32px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: $shadow-soft;
+
+  &__photo-wrap {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    border-radius: 20px;
+    overflow: hidden;
+    background: rgba($color-text-dark, 0.05);
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__badge {
+    font-size: 20px;
+    font-weight: 600;
+    color: $color-text-dark;
+  }
+
+  &__text {
+    font-size: 14px;
+    color: $color-text-on-light;
+    line-height: 1.4;
+    flex-grow: 1;
+  }
+
+  &__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  &__price {
+    display: flex;
+    flex-direction: column;
+
+    strong {
+      font-size: 20px;
+      font-weight: 600;
+      color: $color-text-dark;
+    }
+
+    span {
+      font-size: 13px;
+      color: rgba($color-text-dark, 0.6);
+    }
+  }
+}

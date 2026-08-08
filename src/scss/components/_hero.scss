@@ -1,0 +1,113 @@
+.hero {
+  padding: 40px 0 100px;
+  position: relative;
+  overflow: hidden;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: 1fr 460px;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+
+    @include respond(desktop) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__title {
+    font-size: 72px;
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    margin-bottom: 24px;
+
+    @include respond(tablet) {
+      font-size: 44px;
+    }
+  }
+
+  &__text {
+    color: $color-text-muted;
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 480px;
+    margin-bottom: 32px;
+  }
+
+  &__actions {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 56px;
+
+    @include respond(mobile) {
+      flex-direction: column;
+    }
+  }
+
+  &__media {
+    position: relative;
+    justify-self: center;
+
+    @include respond(desktop) {
+      order: -1;
+      max-width: 320px;
+      margin: 0 auto;
+    }
+  }
+
+  &__photo {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    border-radius: 32px;
+    object-fit: cover;
+    box-shadow: $shadow-card;
+  }
+
+  &__badge {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: $gradient-accent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: $shadow-card;
+    transform: rotate(-12deg);
+  }
+
+  &__badge-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: $color-white;
+  }
+}
+
+.stats {
+  display: flex;
+  gap: 48px;
+  flex-wrap: wrap;
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &__value {
+    font-size: 40px;
+    font-weight: 700;
+    color: $color-white;
+    letter-spacing: -0.02em;
+  }
+
+  &__label {
+    font-size: 14px;
+    color: $color-text-muted;
+  }
+}
