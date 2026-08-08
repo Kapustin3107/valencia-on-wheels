@@ -1,0 +1,11 @@
+.container {
+  max-width: $container-width;
+  margin: 0 auto;
+  padding: 0 $container-padding;
+}
+
+.icon {
+  display: inline-block;
+  fill: currentColor;
+  vertical-align: middle;
+}

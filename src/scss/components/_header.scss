@@ -1,0 +1,13 @@
+.header {
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+
+  .logo {
+    @include flex-center;
+    gap: 8px;
+    font-weight: 600;
+    font-size: 20px;
+    color: $color-primary;
+    width: fit-content;
+  }
+}

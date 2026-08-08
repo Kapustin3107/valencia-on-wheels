@@ -1,0 +1,28 @@
+# Зависимости
+node_modules/
+
+# Собранный проект
+dist/
+
+# Логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# IDE / редакторы
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Переменные окружения
+.env
+.env.local
+
+# Кэш
+.cache/
+.sass-cache/
